@@ -1,0 +1,19 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+.convex/
+*.tsbuildinfo
+
+# Local artifacts and unrelated workspace material
+assets/
+convex/
+out/
+output/
+remotion/
+tmp/
+.agents/
+funeral-program-*.html
+src/convex.ts
+src/stocks.ts
